@@ -1,0 +1,33 @@
+SITE PIERRE LE BRAS - OSTEOPATHE
+=================================
+
+CE QU'IL Y A DANS CE DOSSIER
+  index.html ............... page d'accueil
+  consultation.html ........ la consultation
+  cabinets.html ............ les 2 cabinets + contact
+  mentions-legales.html .... mentions legales (obligatoire)
+  style.css ................ l'apparence du site (ne pas y toucher)
+  images/ .................. les photos
+  sitemap.xml, robots.txt .. fichiers pour Google
+
+LES 3 CHOSES A FAIRE
+  1. Sur Netlify, nommer le site EXACTEMENT :
+        pierre-le-bras-osteopathe
+     (sinon il faut modifier l'adresse dans les fichiers)
+
+  2. Remplacer les liens Doctolib.
+     Ouvrir chaque fichier .html avec TextEdit / Bloc-notes,
+     puis Rechercher-Remplacer :
+        LIEN-DOCTOLIB-INDRE   ->  ton lien Doctolib du cabinet d'Indre
+        LIEN-DOCTOLIB-NANTES  ->  ton lien Doctolib du cabinet de Nantes
+
+  3. Chercher "A COMPLETER" dans cabinets.html et mentions-legales.html
+     et remplir : jours de consultation, SIRET, ADELI, diplome, assurance RCP.
+
+REMPLACER LES PHOTOS PLUS TARD
+  Deposer les nouvelles images dans le dossier images/ en gardant
+  EXACTEMENT les memes noms de fichiers :
+     pierre-le-bras-osteopathe.jpg
+     cabinet-indre.jpg
+     cabinet-nantes.jpg
+  Puis re-deposer le dossier sur Netlify. C'est tout.

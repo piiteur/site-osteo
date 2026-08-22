@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pierre-le-bras-osteopathe.netlify.app/sitemap.xml
