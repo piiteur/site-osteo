@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://pierre-le-bras-osteopathe.netlify.app/sitemap.xml
+Sitemap: https://lebras-osteopathe.fr/sitemap.xml
