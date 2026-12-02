@@ -171,7 +171,7 @@ p { margin: 0 0 1.1em; max-width: 62ch; }
 }
 .nav a:hover, .nav a[aria-current="page"] { border-bottom-color: var(--estuaire); }
 .nav .bouton { border-bottom: 2px solid var(--encre); font-size: 0.85rem; padding: 0.7rem 1.15rem; }
-.nav .bouton:hover { border-bottom-color: var(--estuaire); }
+.nav .bouton:hover { border-bottom-color: var(--encre); }
 
 /* ---------- 6. Sections ---------- */
 .section { padding-block: var(--rythme); }
